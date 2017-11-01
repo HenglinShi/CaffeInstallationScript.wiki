@@ -33,7 +33,13 @@ Then click Open and give the authentication information you just signed up
 Various software has been prepared by the server and well packed so that you can use them easily.
 e.g. 
 
-`module avail`
+```shell
+module avail #list available packages on the server
+module avail <Module Name> #list special packages on the server, e.g. module avail caffe
+
+module load <Module Name> # Load a package, e.g.
+module load caffe
+```
 
 Then you will see available packages, like
 ![](https://github.com/HenglinShi/CaffeInstallationScript/blob/master/moduleAvail.png)
@@ -42,56 +48,44 @@ You can see caffe has already been installed.
 
 If you want to clean packages have been loaded, you can use
 
-´module purge´
+```shell
+module purge #Clean all loaded package
+```
 
 if you want to load a specific package, you can use 
 
-´module load caffe´
+```shell
+module load caffe
+```
 
-You can use 
+```shell
+which caffe #to check the caffe you have loaded.
+```
 
-´which caffe´
-
-to check the caffe you have loaded.
 This caffe was built with OpenCV 2.4.10 and Python 3.4.5. But you can build your own caffe if you want to use Python 2.7. We will talk about this later.
 
 # Build your own caffe based on Python 2.7
 Load python environment
 
-´module load python-env/2.7.10´
+```shell
+module load python-env/2.7.10
+```
 
 Check right python has been loaded
 
-´python -V´
+```shell
+python -V
+```
 
 Down load your own caffe and place it in the right place
 Modifying the Makefile.config
 ![](https://github.com/HenglinShi/CaffeInstallationScript/blob/master/caffeMkCfg1.png)
 ![](https://github.com/HenglinShi/CaffeInstallationScript/blob/master/caffeMkCfg2.png)
 
-
-´make all -j32´
-´make pycaffe´
-
-
-
-
-## Using caffe 1
-The CSC taito-GPU server has already provided 
-
-module purge
-module avail
-module avail <Module Name> ##e.g. module avail caffe
-module load caffe
-
-
-This caffe was built with OpenCV 2.4.10 and Python 3.4.5. If you want build your own caffe based on Python 2.7
-
-
-module purge
-module load python-env/2.7.10
-python -V
-# Down load your own caffe and place it in the right place
+``` shell
+make all -j32
+make pycaffe
+```
 
 
 # How to use Nsight on Taito-GPU
