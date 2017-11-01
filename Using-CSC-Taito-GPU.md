@@ -113,3 +113,7 @@ Then put following command in the terminal
 srun -n 1 -N 1 --gres=gpu:k80:1 --x11=first -p gpu nsight
 ```
 Then a Nsight window will appear on your screen.
+
+# Accessing personal folders
+Please refer following link
+https://research.csc.fi/taito-disk-environment
