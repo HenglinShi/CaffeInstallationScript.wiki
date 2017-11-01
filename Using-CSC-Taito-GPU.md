@@ -109,5 +109,7 @@ Requirements: Putty, Xming
 Then you connect the Taito-GPU server with Putty again.
 Then put following command in the terminal
 
-´srun -n 1 -N 1 --gres=gpu:k80:1 --x11=first -p gpu nsight´
+``` shell
+srun -n 1 -N 1 --gres=gpu:k80:1 --x11=first -p gpu nsight
+```
 Then a Nsight window will appear on your screen.
