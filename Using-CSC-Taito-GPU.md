@@ -1,4 +1,10 @@
 # Activating Your CSC Account
+## Login to CSC services using university authentications
+
+## Activating your account
+
+
+# Login to Taito-GPU server
 
 ## Using caffe 1
 The CSC taito-GPU server has already provided 
