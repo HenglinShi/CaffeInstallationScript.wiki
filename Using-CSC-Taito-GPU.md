@@ -10,9 +10,31 @@ https://sui.csc.fi/web/guest
 Then input your university account and password, and login.
 
 ## Activating your account
+In your dashborad
 
+![](https://github.com/HenglinShi/CaffeInstallationScript/blob/master/adds.png)
+![](https://github.com/HenglinShi/CaffeInstallationScript/blob/master/adds2.png)
+
+Click the Sign Up in the red box. After submitting your application, the "Add Service" icon will disappear. Then you are able to login to the CSC server.
 
 # Login to Taito-GPU server
+## Using Putty
+Open you putty
+
+![](https://github.com/HenglinShi/CaffeInstallationScript/blob/master/PUTTNCONN.png)
+
+Then click Open and give the authentication information you just signed up
+
+# Modules in the Taito-GPU
+Various software has been prepared by the server and well packed so that you can use them easily.
+e.g. 
+''' shell
+module avail
+'''
+
+
+## Using Graphical Interface with X11
+
 
 ## Using caffe 1
 The CSC taito-GPU server has already provided 
