@@ -28,9 +28,10 @@ Then click Open and give the authentication information you just signed up
 # Modules in the Taito-GPU
 Various software has been prepared by the server and well packed so that you can use them easily.
 e.g. 
-''' shell
-module avail
-'''
+
+`module avail`
+Then you will see available packages, like
+![](https://github.com/HenglinShi/CaffeInstallationScript/blob/master/moduleAvail.png)
 
 
 ## Using Graphical Interface with X11
