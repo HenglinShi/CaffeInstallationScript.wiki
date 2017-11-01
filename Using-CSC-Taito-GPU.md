@@ -41,9 +41,9 @@ module load <Module Name> # Load a package, e.g.
 module load caffe
 ```
 
-For example, if you put module 
+For example, if you put 
 ```shell
-avail
+module  avail
 ```
 in the terminal, you will get
 ![](https://github.com/HenglinShi/CaffeInstallationScript/blob/master/moduleAvail.png)
