@@ -1,5 +1,4 @@
-# Using CSC Taito-GPU
-
+# Activating Your CSC account
 
 ## Using caffe 1
 The CSC taito-GPU server has already provided 
