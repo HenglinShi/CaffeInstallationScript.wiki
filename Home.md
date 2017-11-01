@@ -1,7 +1,7 @@
 # Using CSC Taito-GPU
 
 
-##Using caffe 1
+## Using caffe 1
 The CSC taito-GPU server has already provided 
 
 module purge
