@@ -41,7 +41,10 @@ module load <Module Name> # Load a package, e.g.
 module load caffe
 ```
 
-Then you will see available packages, like
+For example, if you put module 
+```shell
+avail
+```in the terminal, you will get
 ![](https://github.com/HenglinShi/CaffeInstallationScript/blob/master/moduleAvail.png)
 
 You can see caffe has already been installed.
