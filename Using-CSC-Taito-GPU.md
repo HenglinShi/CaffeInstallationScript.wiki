@@ -1,8 +1,12 @@
 # Activating Your CSC Account
 ## Login to CSC services using university authentications
 https://sui.csc.fi/web/guest
+
+
 ![](https://github.com/HenglinShi/CaffeInstallationScript/blob/master/lg1.png)
 ![](https://github.com/HenglinShi/CaffeInstallationScript/blob/master/lg2.png)
+
+
 Then input your university account and password, and login.
 
 ## Activating your account
