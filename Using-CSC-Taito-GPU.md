@@ -110,7 +110,7 @@ Then you connect the Taito-GPU server with Putty again.
 Then put following command in the terminal
 
 ``` shell
-srun -n 1 -N 1 --gres=gpu:k80:1 --x11=first -p gpu nsight
+srun -N 1 -n 1 --mem-per-cpu=32000 -t72:00:00 --gres=gpu:p100:1 -p gpu --x11=first /appl/opt/cuda/9.0/bin/nsight
 ```
 Then a Nsight window will appear on your screen.
 
